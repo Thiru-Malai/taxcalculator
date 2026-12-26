@@ -8,11 +8,11 @@
 Your salary data stays on your device inside browser storage. You can export a backup file anytime, and the site works without a login, server, or tracking.
 
 <p align="center">
-  <a href="https://thiru-malai.github.io/taxcalculator/" style="text-decoration:none;"><img src="./public/visit-taxpine.svg" alt="Visit TaxPine" height="40" /></a>
+  <a href="https://thiru-malai.github.io/taxpine/" style="text-decoration:none;"><img src="./public/visit-taxpine.svg" alt="Visit TaxPine" height="40" /></a>
 </p>
 
 <p align="center" style="display:flex;justify-content:center;align-items:center;gap:8px;">
-  <a href="https://github.com/Thiru-Malai/taxcalculator/actions/workflows/deploy.yml" style="text-decoration:none;"><img src="https://github.com/Thiru-Malai/taxcalculator/actions/workflows/deploy.yml/badge.svg" alt="Deploy to GitHub Pages" /></a> <img src="https://img.shields.io/badge/Privacy-100%25%20Local-2e7d32" alt="100% Local" /> <a href="./LICENSE" style="text-decoration:none;"><img src="https://img.shields.io/badge/License-MIT-blue" alt="MIT License" /></a>
+  <a href="https://github.com/Thiru-Malai/taxpine/actions/workflows/deploy.yml" style="text-decoration:none;"><img src="https://github.com/Thiru-Malai/taxpine/actions/workflows/deploy.yml/badge.svg" alt="Deploy to GitHub Pages" /></a> <img src="https://img.shields.io/badge/Privacy-100%25%20Local-2e7d32" alt="100% Local" /> <a href="./LICENSE" style="text-decoration:none;"><img src="https://img.shields.io/badge/License-MIT-blue" alt="MIT License" /></a>
 </p>
 
 <p align="center">
@@ -101,8 +101,8 @@ Tamil Nadu Professional Tax defaults:
 Requirements: Node.js 20+ and npm.
 
 ```bash
-git clone https://github.com/Thiru-Malai/taxcalculator.git
-cd taxcalculator
+git clone https://github.com/Thiru-Malai/taxpine.git
+cd taxpine
 npm ci
 npm run dev
 ```
@@ -162,7 +162,7 @@ src/
 
 ## Deployment
 
-Pushes to `master` trigger `.github/workflows/deploy.yml`, which builds `dist/` with `base: '/taxcalculator/'` from `vite.config.ts` and deploys it to GitHub Pages.
+Pushes to `master` trigger `.github/workflows/deploy.yml`, which builds `dist/` with `base: '/taxpine/'` from `vite.config.ts` and deploys it to GitHub Pages.
 
 ## Tech Stack
 
