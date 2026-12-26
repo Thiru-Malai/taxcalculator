@@ -1,0 +1,230 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+
+  /* Semantic tokens mapped to CSS variables so Light/Dark switch seamlessly */
+  --color-canvas: var(--bg-canvas);
+  --color-surface: var(--bg-surface);
+  --color-surface-elevated: var(--bg-surface-elevated);
+  --color-subtle: var(--bg-subtle);
+  --color-line: var(--border-line);
+  --color-line-strong: var(--border-line-strong);
+  --color-ink: var(--text-ink);
+  --color-ink-secondary: var(--text-secondary);
+  --color-ink-muted: var(--text-muted);
+  --color-accent: var(--accent-primary);
+  --color-accent-hover: var(--accent-hover);
+  --color-accent-soft: var(--accent-soft);
+  --color-accent-2: var(--accent-violet);
+  --color-accent-peach: var(--accent-peach);
+  --color-positive: var(--color-pos);
+  --color-positive-soft: var(--color-pos-soft);
+  --color-warning: var(--color-warn);
+  --color-warning-soft: var(--color-warn-soft);
+  --color-warning-line: var(--color-warn-line);
+  --color-danger: var(--color-neg);
+  --color-danger-soft: var(--color-neg-soft);
+}
+
+:root {
+  color-scheme: light;
+  --bg-canvas: #f3f4f8;
+  --bg-surface: #ffffff;
+  --bg-surface-elevated: #f8f9fc;
+  --bg-subtle: #ebedf4;
+  --border-line: rgba(20, 21, 27, 0.09);
+  --border-line-strong: rgba(20, 21, 27, 0.18);
+  --text-ink: #14151b;
+  --text-secondary: #2e3242;
+  --text-muted: #50566b;
+  --accent-primary: #2d4fc7;
+  --accent-hover: #213eaa;
+  --accent-solid: #334ec7;
+  --accent-solid-hover: #2840b0;
+  --accent-soft: #eaeefe;
+  --accent-violet: #5140b8;
+  --accent-peach: #b44e18;
+  --color-pos: #0b6e4e;
+  --color-pos-soft: #e3f5ee;
+  --color-warn: #8c4a0a;
+  --color-warn-soft: #fdf1e3;
+  --color-warn-line: #eac69b;
+  --color-neg: #a62646;
+  --color-neg-soft: #fcebef;
+  --hero-bg: #dbe0fc;
+  --hero-ink: #14151b;
+  --hero-muted: #2d3252;
+  --hero-badge-bg: rgba(255, 255, 255, 0.72);
+  --hero-divider: rgba(20, 21, 27, 0.14);
+  --card-shadow: 0 1px 2px rgba(20, 21, 27, 0.04);
+  --seg-shadow: 0 1px 2px rgba(20, 21, 27, 0.08);
+  --nav-active-bg: #e7eaf6;
+  --bar-muted: #d2d6e4;
+  --donut-neutral: #2e3242;
+  --donut-copper: #9b654c;
+  --cap-home-loan: #5140b8;
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+  /* True Spectra Analytics matte-graphite dark palette */
+  --bg-canvas: #191a1f;
+  --bg-surface: #25262e;
+  --bg-surface-elevated: #2d2f3a;
+  --bg-subtle: #32343f;
+  --border-line: rgba(255, 255, 255, 0.07);
+  --border-line-strong: rgba(255, 255, 255, 0.16);
+  --text-ink: #f0f1f5;
+  --text-secondary: #c4c7d4;
+  --text-muted: #9b9fae;
+  --accent-primary: #a3affa;
+  --accent-hover: #b8c2ff;
+  --accent-solid: #4e5bc9;
+  --accent-solid-hover: #5d6ad4;
+  --accent-soft: rgba(163, 175, 250, 0.15);
+  --accent-violet: #abb5f8;
+  --accent-peach: #f5a673;
+  --color-pos: #6ee7b7;
+  --color-pos-soft: rgba(110, 231, 183, 0.14);
+  --color-warn: #f5a673;
+  --color-warn-soft: rgba(245, 166, 115, 0.15);
+  --color-warn-line: rgba(245, 166, 115, 0.34);
+  --color-neg: #f5897e;
+  --color-neg-soft: rgba(245, 137, 126, 0.15);
+  --hero-bg: #abb5f8;
+  --hero-ink: #14151b;
+  --hero-muted: #2a2d42;
+  --hero-badge-bg: rgba(255, 255, 255, 0.65);
+  --hero-divider: rgba(20, 21, 27, 0.14);
+  --card-shadow: none;
+  --seg-shadow: 0 1px 2px rgba(0, 0, 0, 0.28);
+  --nav-active-bg: #32343f;
+  --bar-muted: #3c3f4d;
+  --donut-neutral: #e4e6ee;
+  --donut-copper: #a8765e;
+  --cap-home-loan: #abb5f8;
+}
+
+/* Keep white-on-accent filled buttons >= 4.5:1 AA in both themes while keeping accent text luminous */
+.bg-accent.text-white {
+  background-color: var(--accent-solid);
+}
+
+.bg-accent.text-white:hover {
+  background-color: var(--accent-solid-hover);
+}
+
+[data-theme="dark"] ::selection {
+  background-color: rgba(163, 175, 250, 0.3);
+  color: var(--text-ink);
+}
+
+[data-theme="dark"] input,
+[data-theme="dark"] select,
+[data-theme="dark"] textarea {
+  caret-color: var(--accent-primary);
+}
+
+[data-theme="dark"] ::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+[data-theme="dark"] ::-webkit-scrollbar-track {
+  background: var(--bg-canvas);
+}
+
+[data-theme="dark"] ::-webkit-scrollbar-thumb {
+  background: #3d404f;
+  border-radius: 9999px;
+  border: 2px solid var(--bg-canvas);
+}
+
+[data-theme="dark"] ::-webkit-scrollbar-thumb:hover {
+  background: var(--text-muted);
+}
+
+@layer base {
+  html {
+    background-color: var(--bg-canvas);
+    color: var(--text-ink);
+    font-family: var(--font-sans);
+    font-size: 100%;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+
+  body {
+    background-color: var(--bg-canvas);
+    color: var(--text-ink);
+    font-size: 0.9375rem;
+    font-weight: 400;
+    line-height: 1.5;
+  }
+
+  h1, h2, h3 {
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  ::selection {
+    background-color: rgba(69, 119, 245, 0.22);
+    color: var(--text-ink);
+  }
+
+  input[type="number"]::-webkit-inner-spin-button,
+  input[type="number"]::-webkit-outer-spin-button {
+    opacity: 0.55;
+  }
+
+  :where(button, a, input, select, textarea, summary):focus-visible {
+    outline: 2px solid var(--accent-primary);
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.ui-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-line);
+  border-radius: 16px;
+  box-shadow: var(--card-shadow);
+}
+
+.spectra-hero-card {
+  background-color: var(--hero-bg);
+  color: var(--hero-ink);
+  border-radius: 16px;
+}
+
+.nav-active {
+  background: var(--nav-active-bg);
+  color: var(--text-ink);
+  border: 1px solid var(--border-line-strong);
+}
+
+.seg-active {
+  background-color: var(--bg-surface);
+  color: var(--text-ink);
+  box-shadow: var(--seg-shadow);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
