@@ -1,4 +1,4 @@
-# DESIGN.md — SalaryTax (Spectra Analytics System)
+# DESIGN.md — TaxPine (Spectra Analytics System)
 
 ## 1. Aesthetic Direction & Default Theme
 

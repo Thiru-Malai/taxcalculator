@@ -37,7 +37,7 @@ Used throughout the financial year alongside monthly payslips (reconciling credi
 
 ## Brand Commitments
 
-- **Product name:** `SalaryTax`
+- **Product name:** `TaxPine`
 - **Voice:** Direct, plain Indian payroll terminology (`Basic`, `HRA`, `Special allowance`, `Core allowance`, `Conveyance allowance`, `TDS`, `TN PT`, `STIP`, `LOP`, `Lower tax`, `Local only`, `Reset` → `Clear data` / `Cancel`).
 - **Binding visual reference:** User explicitly selected **Spectra Analytics Dashboard** (`#27424504`) as the dark-theme and dashboard layout reference (documented in `DESIGN.md`).
 

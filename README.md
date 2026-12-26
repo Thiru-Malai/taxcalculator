@@ -1,10 +1,31 @@
-# SalaryTax: Tamil Nadu Salary & Income Tax Calculator
+<h1>
+  <img src="./public/favicon.svg" alt="TaxPine logo" width="36" height="36" align="absmiddle" />
+  &nbsp;TaxPine
+</h1>
 
-Browser-based payroll and income tax calculator for salaried employees in Tamil Nadu. It models an April to March financial year, compares New vs. Old tax regimes side by side, reconciles payslip TDS against remaining months, calculates STIP variable pay, and compares earned leave encashment options.
+TaxPine is a payroll and income tax calculator website for salaried employees in Tamil Nadu. It models an April to March financial year, compares New vs. Old tax regimes side by side, reconciles payslip TDS against remaining months, calculates STIP variable pay, and compares earned leave encashment options.
 
-Every calculation runs in your browser. Data saves to `localStorage` with JSON export and import. There is no backend, account system, or external analytics.
+Everything runs locally in your browser with `localStorage` persistence and JSON export and import. There is no backend, account system, or external analytics.
 
-**Live app:** [thiru-malai.github.io/taxcalculator](https://thiru-malai.github.io/taxcalculator/)
+<p align="center">
+  <a href="https://thiru-malai.github.io/taxcalculator/" style="text-decoration:none;"><img src="./public/visit-taxpine.svg" alt="Visit TaxPine" height="40" /></a>
+</p>
+
+<p align="center" style="display:flex;justify-content:center;align-items:center;gap:8px;">
+  <a href="https://github.com/Thiru-Malai/taxcalculator/actions/workflows/deploy.yml" style="text-decoration:none;"><img src="https://github.com/Thiru-Malai/taxcalculator/actions/workflows/deploy.yml/badge.svg" alt="Deploy to GitHub Pages" /></a> <img src="https://img.shields.io/badge/Privacy-100%25%20Local-2e7d32" alt="100% Local" /> <a href="./LICENSE" style="text-decoration:none;"><img src="https://img.shields.io/badge/License-MIT-blue" alt="MIT License" /></a>
+</p>
+
+<p align="center">
+  <a href="https://buymeacoffee.com/thirumalaikg" style="text-decoration:none;"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" height="44" /></a>
+</p>
+
+<p align="center">
+  <img src="./public/cover-images/dark-theme.png" alt="TaxPine dashboard (dark theme)" width="100%" />
+</p>
+
+<p align="center">
+  <img src="./public/cover-images/light-theme.png" alt="TaxPine dashboard (light theme)" width="100%" />
+</p>
 
 ## Features
 

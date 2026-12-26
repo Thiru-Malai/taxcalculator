@@ -242,10 +242,18 @@ export default function App() {
 
   const sidebarContent = (
     <div className="flex h-full flex-col border-r border-line bg-surface">
-      <div className="flex items-center justify-between px-5 py-5">
-        <div>
-          <p className="text-lg font-bold tracking-[-0.025em] text-accent">SalaryTax</p>
-          <p className="text-xs font-medium text-ink-muted">Tamil Nadu · FY {profile.financialYear}</p>
+      <div className="flex items-center justify-between px-4 py-5">
+        <div className="flex min-w-0 items-center gap-2.5">
+          <img
+            src={`${import.meta.env.BASE_URL}favicon.svg`}
+            alt=""
+            aria-hidden="true"
+            className="h-10 w-10 shrink-0"
+          />
+          <div className="min-w-0">
+            <p className="text-lg leading-tight font-bold tracking-[-0.025em] text-accent">TaxPine</p>
+            <p className="whitespace-nowrap text-xs font-medium text-ink-muted">Tamil Nadu · FY {profile.financialYear}</p>
+          </div>
         </div>
         <button
           ref={closeMenuButtonRef}
@@ -366,7 +374,7 @@ export default function App() {
         Skip to content
       </a>
 
-      <aside className="hidden lg:sticky lg:top-0 lg:block lg:h-screen lg:w-56 lg:shrink-0">
+      <aside className="hidden lg:sticky lg:top-0 lg:block lg:h-screen lg:w-60 lg:shrink-0">
         {sidebarContent}
       </aside>
 
@@ -377,7 +385,7 @@ export default function App() {
           aria-label="Navigation menu"
           className="fixed inset-0 z-40 flex lg:hidden"
         >
-          <div className="w-60 shrink-0 shadow-xl">{sidebarContent}</div>
+          <div className="w-[272px] shrink-0 shadow-xl">{sidebarContent}</div>
           <button
             type="button"
             tabIndex={-1}

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="154" height="44" viewBox="0 0 154 44" role="img" aria-label="Visit TaxPine">
+  <title>Visit TaxPine</title>
+  <rect x="0.75" y="0.75" width="152.5" height="42.5" rx="9" fill="#ffffff" stroke="#14151b" stroke-opacity="0.14" stroke-width="1.5" />
+  <g transform="translate(11.45, 5.3) scale(0.26)">
+    <rect x="57.2" y="89" width="13.6" height="29.5" rx="2" fill="#7a4e2d" />
+    <g opacity="0.55">
+      <polygon points="64,10 48,37 80,37" fill="#334ec7" stroke="#334ec7" stroke-width="2.5" stroke-linejoin="round" />
+    </g>
+    <g opacity="0.8">
+      <polygon points="64,28 44,63 84,63" fill="#334ec7" stroke="#334ec7" stroke-width="2.5" stroke-linejoin="round" />
+    </g>
+    <polygon points="64,47 39.5,90 88.5,90" fill="#334ec7" stroke="#334ec7" stroke-width="2.5" stroke-linejoin="round" />
+  </g>
+  <text x="43.8" y="27.6" fill="#14151b" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" letter-spacing="-0.2">Visit TaxPine</text>
+</svg>

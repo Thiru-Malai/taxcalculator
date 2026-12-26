@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <rect x="0" y="0" width="128" height="128" rx="28" fill="#ffffff" />
+  <rect
+    x="1"
+    y="1"
+    width="126"
+    height="126"
+    rx="27"
+    stroke="#14151b"
+    stroke-opacity="0.12"
+    stroke-width="2"
+  />
+  <rect x="57.2" y="89" width="13.6" height="29.5" rx="2" fill="#7a4e2d" />
+  <g opacity="0.55">
+    <polygon
+      points="64,10 48,37 80,37"
+      fill="#334ec7"
+      stroke="#334ec7"
+      stroke-width="2.5"
+      stroke-linejoin="round"
+    />
+  </g>
+  <g opacity="0.8">
+    <polygon
+      points="64,28 44,63 84,63"
+      fill="#334ec7"
+      stroke="#334ec7"
+      stroke-width="2.5"
+      stroke-linejoin="round"
+    />
+  </g>
+  <polygon
+    points="64,47 39.5,90 88.5,90"
+    fill="#334ec7"
+    stroke="#334ec7"
+    stroke-width="2.5"
+    stroke-linejoin="round"
+  />
+</svg>
