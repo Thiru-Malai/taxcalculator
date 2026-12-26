@@ -3,9 +3,9 @@
   &nbsp;TaxPine
 </h1>
 
-TaxPine is a payroll and income tax calculator website for salaried employees in Tamil Nadu. It models an April to March financial year, compares New vs. Old tax regimes side by side, reconciles payslip TDS against remaining months, calculates STIP variable pay, and compares earned leave encashment options.
+**TaxPine** is a free, privacy-friendly salary and income tax calculator for salaried employees in Tamil Nadu. Enter your monthly pay to see your yearly take-home salary, compare India's **New vs. Old tax regime** for **FY 2025-26** and **FY 2026-27**, calculate **Tamil Nadu Professional Tax**, and plan monthly **TDS** from April to March.
 
-Everything runs locally in your browser with `localStorage` persistence and JSON export and import. There is no backend, account system, or external analytics.
+Your salary data stays on your device inside browser storage. You can export a backup file anytime, and the site works without a login, server, or tracking.
 
 <p align="center">
   <a href="https://thiru-malai.github.io/taxcalculator/" style="text-decoration:none;"><img src="./public/visit-taxpine.svg" alt="Visit TaxPine" height="40" /></a>
@@ -20,35 +20,62 @@ Everything runs locally in your browser with `localStorage` persistence and JSON
 </p>
 
 <p align="center">
-  <img src="./public/cover-images/dark-theme.png" alt="TaxPine dashboard (dark theme)" width="100%" />
+  <img src="./public/cover-images/cover.png" alt="TaxPine dashboard on desktop and mobile (dark theme)" width="100%" />
 </p>
 
-<p align="center">
-  <img src="./public/cover-images/light-theme.png" alt="TaxPine dashboard (light theme)" width="100%" />
+## Screenshots
+
+<table>
+  <tr>
+    <td width="50%">
+      <img src="./public/screenshots/dashboard.png" alt="TaxPine Dashboard (dark theme)" width="100%" />
+    </td>
+    <td width="50%">
+      <img src="./public/screenshots/salary.png" alt="TaxPine Salary (dark theme)" width="100%" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <img src="./public/screenshots/tax-info.png" alt="TaxPine Tax info (dark theme)" width="100%" />
+    </td>
+    <td width="50%">
+      <img src="./public/screenshots/deductions.png" alt="TaxPine Deductions (dark theme)" width="100%" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <img src="./public/screenshots/breakdown-light.png" alt="TaxPine Tax breakdown (light theme)" width="100%" />
+    </td>
+    <td width="50%">
+      <img src="./public/screenshots/leave-planner-light.png" alt="TaxPine Leave planner (light theme)" width="100%" />
+    </td>
+  </tr>
+</table>
+
+<p align="center" style="display:flex;justify-content:center;gap:16px;">
+  <img src="./public/screenshots/mobile-dashboard-dark.png" alt="TaxPine Mobile Dashboard (dark theme)" width="260" /> <img src="./public/screenshots/mobile-dashboard-light.png" alt="TaxPine Mobile Dashboard (light theme)" width="260" />
 </p>
 
 ## Features
 
-| Area | What it covers |
-| --- | --- |
-| **Income tax (FY 2025-26 & 2026-27)** | Slab calculation for New and Old regimes, standard deduction, Section 87A rebate, marginal relief (New regime), surcharge, and 4% health and education cess. |
-| **Tamil Nadu Professional Tax** | Half-yearly H1 (Apr to Sep) and H2 (Oct to Mar) calculation using Greater Chennai Corporation slabs (₹2,500 annual cap). Editable deduction months and custom slabs. Deductible under Section 16(iii) in Old regime only. |
-| **Monthly salary & revisions** | Tracks Basic, HRA, Special allowance, Core allowance, Conveyance allowance, DA, and Other fixed pay. Supports Employee PF modes, chained mid-year hikes (percentage scaling or manual overrides), and per-month LOP or component edits. |
-| **TDS reconciliation** | Enter actual TDS and supplementary tax for credited months. Those months stay locked while the engine spreads remaining annual tax across blank future months. |
-| **Extras & deductions** | Bonuses, active or retirement leave encashment (Section 10(10AA)), misc benefits (taxable, exempt, or partial), HRA exemption, and Chapter VI-A caps (80C, 80CCD(1B), 24(b), employer NPS). |
-| **STIP calculator** | Forward calculation (standard multiplicative and weighted company + individual formulas, target bonus % helper, proration, gross override) and reverse calculation to recover factors from past payouts. Optional annual payout link into payroll. |
-| **Leave planner** | Read-only what-if comparing encashing earned leave now against next year after an April hike, optional 1-year investment return, and India CPI inflation adjustment. |
-| **Views & charts** | Dashboard, Tax info tracker, Tax breakdown, Apr-Mar payroll table, and Rupee split donut chart. Includes dark and light themes. |
+- **Income tax comparison (FY 2025-26 & 2026-27):** Compares your annual tax under both New and Old regimes and highlights which one saves you more. Covers standard deduction, Section 87A rebate, marginal relief, surcharge, and 4% cess.
+- **Tamil Nadu Professional Tax:** Calculates your half-yearly Professional Tax (Apr to Sep and Oct to Mar) using Greater Chennai Corporation slabs, capped at ₹2,500 a year. Lets you pick deduction months or enter custom slabs. Deducts under Old regime only.
+- **Monthly salary & mid-year hikes:** Breaks down your take-home pay from Basic, HRA, Special, Core, Conveyance, DA, and other fixed pay. Supports Employee PF options, mid-year raises (by percentage or exact amount), and unpaid leave (LOP) edits for any month.
+- **Actual TDS tracking:** Enter the tax already deducted on your past payslips. Those months lock in while TaxPine spreads the remaining yearly tax across future months.
+- **Bonuses & tax-saving deductions:** Add bonuses, leave encashment (while working or at retirement under Section 10(10AA)), and extra benefits. Track HRA exemption and common deductions like 80C, 80D, 80CCD(1B), home loan interest 24(b), and employer NPS.
+- **Variable pay (STIP) calculator:** Estimate your yearly performance bonus using company and individual ratings, prorate for partial years, or work backward from past payouts to find your missing factor. Add the payout straight into your tax plan if you want.
+- **Leave encashment planner:** Check whether cashing out earned leave now pays more than waiting until next year's raise. Accounts for extra tax, optional investment returns, and India CPI inflation without changing your saved salary plan.
+- **Clear charts & mobile layout:** Switch between Dashboard, Tax info, Tax breakdown, Apr to Mar payroll table, and Rupee split chart. Works on desktop and mobile in dark and light themes.
 
 > [!NOTE]
-> The CPI inflation preset in `src/engine/leaveComparison.ts` uses a static MoSPI provisional November 2026 figure (`6.17%` combined, `5.46%` urban). You can override it in the UI or update the constant when newer data publishes.
+> The inflation preset in `src/engine/leaveComparison.ts` starts with MoSPI's provisional November 2026 India CPI figure (`6.17%` combined, `5.46%` urban). You can type any rate in the app or update that constant when newer numbers come out.
 
 > [!IMPORTANT]
-> This tool covers salaried Tamil Nadu payroll only. Non-salary income (capital gains, fixed deposits, rental income) and other states' Professional Tax slabs are out of scope.
+> TaxPine covers salaried income in Tamil Nadu. It excludes non-salary income (capital gains, fixed deposits, rent) and other states' Professional Tax rules.
 
 ## Tax Rules Summary
 
-Rules live in `src/engine/taxRules.ts` and `src/engine/stateTaxRules/tamilNadu.ts`:
+TaxPine calculates tax using the rules in `src/engine/taxRules.ts` and `src/engine/stateTaxRules/tamilNadu.ts`:
 
 | Rule | New Regime | Old Regime |
 | --- | --- | --- |
@@ -106,7 +133,7 @@ src/
 │   ├── SummaryBanner.tsx         # Regime headline comparison
 │   └── TaxBreakdownView.tsx      # Detailed slab, rebate, surcharge, and cess breakdown
 ├── engine/
-│   ├── defaults.ts               # Empty and example profiles
+│   ├── defaults.ts               # Starter default and sample profiles
 │   ├── incomeTax.ts              # Slab, rebate, marginal relief, surcharge, cess math
 │   ├── leaveComparison.ts        # Exact marginal tax & inflation-adjusted leave math
 │   ├── leaveEncashment.ts        # Active and Section 10(10AA) encashment math
@@ -125,13 +152,13 @@ src/
 
 ## Privacy & Data Storage
 
-- Profile data saves under `localStorage` key `india-tax-calc-tn-v1`.
-- Theme preference saves under `tax-calc-theme`.
-- Fonts bundle locally through `@fontsource/inter`. No external CDN or API requests occur at runtime.
-- Schema upgrades merge safe defaults during load and JSON import, so older backup files keep working.
+- Your salary profile saves in your browser under `localStorage` key `india-tax-calc-tn-v1`.
+- Your theme choice saves under `tax-calc-theme`.
+- Fonts bundle with the app via `@fontsource/inter`, so no outside font or API calls happen while you use it.
+- Older backup files keep working when new fields get added.
 
 > [!TIP]
-> Use **Export** in the top bar before clearing browser storage or switching devices. **Reset** clears `localStorage`, and the toast right after includes an **Undo** button.
+> Use **Export** in the top bar before clearing browser data or switching devices. **Reset** clears your saved data, and the message right after offers an **Undo** button.
 
 ## Deployment
 
