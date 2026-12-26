@@ -1,6 +1,6 @@
 # SalaryTax: Tamil Nadu Salary & Income Tax Calculator
 
-Browser-based payroll and income tax calculator for salaried employees in Tamil Nadu (Greater Chennai Corporation jurisdiction). It models an April to March financial year, compares New vs. Old tax regimes side by side, reconciles payslip TDS against remaining months, calculates STIP variable pay, and compares earned leave encashment options.
+Browser-based payroll and income tax calculator for salaried employees in Tamil Nadu. It models an April to March financial year, compares New vs. Old tax regimes side by side, reconciles payslip TDS against remaining months, calculates STIP variable pay, and compares earned leave encashment options.
 
 Every calculation runs in your browser. Data saves to `localStorage` with JSON export and import. There is no backend, account system, or external analytics.
 
@@ -37,7 +37,7 @@ Rules live in `src/engine/taxRules.ts` and `src/engine/stateTaxRules/tamilNadu.t
 | Surcharge bands | 10% / 15% / 25% above ₹50L / ₹1Cr / ₹2Cr | 10% / 15% / 25% / 37% above ₹50L / ₹1Cr / ₹2Cr / ₹5Cr |
 | Cess | 4% | 4% |
 
-Tamil Nadu Professional Tax defaults (Greater Chennai Corporation half-yearly gross income):
+Tamil Nadu Professional Tax defaults:
 
 | Half-yearly gross | Tax per half-year |
 | --- | --- |
